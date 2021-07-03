@@ -56,6 +56,23 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 
 ![image](https://user-images.githubusercontent.com/86832219/124354520-096fef80-dc2a-11eb-9442-7930b0445e55.png)
 
+* The layout preview is obtained by using the below command
+
+![50](https://user-images.githubusercontent.com/86832219/124355218-aaac7500-dc2d-11eb-8dcb-dafdb640b2a0.PNG)
+
+*For central view of inverter layout press s and then v
+
+![20](https://user-images.githubusercontent.com/86832219/124355301-fe1ec300-dc2d-11eb-90a8-d6d248589621.PNG)
+
+* By using extractall an extracted file is generated. 
+
+![19](https://user-images.githubusercontent.com/86832219/124355320-17c00a80-dc2e-11eb-8850-abbc3a930aff.PNG)
+
+![image](https://user-images.githubusercontent.com/86832219/124355483-0cb9aa00-dc2f-11eb-9a7a-315eec19b86f.png)
+
+
+
+
 
 
 
