@@ -42,13 +42,21 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 * The characterisation of Inverter depends upon the following factors
 * Derive actual dimensions for the function
 * Script to create layout in Magic
-* Final layout and input output 
+* Final layout and input output * 
 
 * The standard cell library is obtained into our design by cloning git repository
 * The git link is as follows
 * `https://github.com/nickson-jose/vsdstdcelldesign.git`
-![git clone](https://user-images.githubusercontent.com/86832219/124353045-a11d1000-dc21-11eb-881f-f1479ad2e265.png)
+
+![image](https://user-images.githubusercontent.com/86832219/124353140-59e34f00-dc22-11eb-98cc-92ab75c2b5bc.png)
+
 ![vsdstdcelldesign](https://user-images.githubusercontent.com/86832219/124353066-c6aa1980-dc21-11eb-9c47-c10735813386.PNG)
+
+* The tech file is copied using cp command
+[image](https://user-images.githubusercontent.com/86832219/124354361-3cfe4a00-dc29-11eb-8da1-424ff910d607.png)
+
+![image](https://user-images.githubusercontent.com/86832219/124354184-666aa600-dc28-11eb-80a5-09b46be654a0.png)
+
 
 
 
