@@ -64,11 +64,17 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 
 ![20](https://user-images.githubusercontent.com/86832219/124355301-fe1ec300-dc2d-11eb-90a8-d6d248589621.PNG)
 
-* By using extractall an extracted file is generated. 
+* By using extract all an extracted file is generated. 
 
 ![19](https://user-images.githubusercontent.com/86832219/124355320-17c00a80-dc2e-11eb-8850-abbc3a930aff.PNG)
 
+* By using ext2spice spice netlist is generated.
+
 ![image](https://user-images.githubusercontent.com/86832219/124355483-0cb9aa00-dc2f-11eb-9a7a-315eec19b86f.png)
+
+
+![image](https://user-images.githubusercontent.com/86832219/124355646-e21c2100-dc2f-11eb-8529-5f7ef89c2275.png)
+
 
 
 
