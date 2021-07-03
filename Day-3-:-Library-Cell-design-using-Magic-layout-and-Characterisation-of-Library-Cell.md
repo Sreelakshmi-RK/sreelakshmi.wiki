@@ -72,8 +72,29 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 
 ![image](https://user-images.githubusercontent.com/86832219/124355483-0cb9aa00-dc2f-11eb-9a7a-315eec19b86f.png)
 
+* The extracted file is as below
 
-![image](https://user-images.githubusercontent.com/86832219/124355646-e21c2100-dc2f-11eb-8529-5f7ef89c2275.png)
+![image](https://user-images.githubusercontent.com/86832219/124355989-75098b00-dc31-11eb-83d4-d30784357537.png)
+* Modify using Escape+i
+
+* The modified spice netlist is as below
+
+![17](https://user-images.githubusercontent.com/86832219/124355724-5060e380-dc30-11eb-8bf0-ea470eab97b1.PNG)
+
+
+![22](https://user-images.githubusercontent.com/86832219/124356217-7b4c3700-dc32-11eb-8465-799f7a4af6cb.PNG)
+
+
+![21](https://user-images.githubusercontent.com/86832219/124356224-83a47200-dc32-11eb-97d9-7d95f0e84db2.PNG)
+
+
+![25](https://user-images.githubusercontent.com/86832219/124356269-b9e1f180-dc32-11eb-9aa0-b64bb4c7260c.PNG)
+
+
+![23](https://user-images.githubusercontent.com/86832219/124356257-a9ca1200-dc32-11eb-9a16-496d8a546584.PNG)
+
+
+![24](https://user-images.githubusercontent.com/86832219/124356264-b0f12000-dc32-11eb-8030-d290e6b63aea.PNG)
 
 
 
