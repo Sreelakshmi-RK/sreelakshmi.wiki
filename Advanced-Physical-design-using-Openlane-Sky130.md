@@ -1,4 +1,4 @@
-# Day 1 :Inception of Open Source EDA ,OpenLane sky130PDK
+## Day 1 :Inception of Open Source EDA ,OpenLane sky130PDK
 
 **Introduction**
 * Integrated circuit is the one in which thousand of gates ,resistors and capacitors are fabricated into it.An IC act as a memory,timer,counter ,amplifier etc.The main advantage of Ic is they are small in size and when comes to the functionality they does the best job.They are availabel in the form of packages.
