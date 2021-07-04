@@ -266,6 +266,16 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 ![24](https://user-images.githubusercontent.com/86832219/124356264-b0f12000-dc32-11eb-8030-d290e6b63aea.PNG)
 
        ***
+
+# Day 4 : Pre-layout timing analysis and importance of good clock tree
+
+**Setup time**: The time interval for which the data has to be stable before the clock edge is called setup time.
+**Hold time** :The time interval for which the data has to be stable after the clock edge is called hold time.
+**Skew:** The difference in the arrival of clock from clock source to clock pin of flipflops.The skew has to be as minimum as possible.Practically zero skew is not possible.
+**Latency **:The amount of time taken to travel from clock source to clock definition point.
+
+
+
 # Day 5: Routing and Power Distribution
 
 Routing : The process of interconnecting the metal wire to all the cells  i.e., Macros,stdcells which are present in the core. Electrical connections using metals and vias are created in the layout, defined by the logical connections which are present in the netlist.Connections are made using vias for different metals.The main goal of routing is to reduce the total interconnect length.  
