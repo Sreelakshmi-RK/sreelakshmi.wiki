@@ -296,6 +296,18 @@ When u press g reference cell can be seen.
 
 ![39](https://user-images.githubusercontent.com/86832219/124392888-6f857100-dd15-11eb-9b0f-9fe4b5ba899a.PNG)
 
+![36](https://user-images.githubusercontent.com/86832219/124392939-afe4ef00-dd15-11eb-9054-ec341c65dc26.PNG)
+
+![40](https://user-images.githubusercontent.com/86832219/124392960-d014ae00-dd15-11eb-8634-af1423ba270f.PNG)
+
+![41](https://user-images.githubusercontent.com/86832219/124392967-d9057f80-dd15-11eb-86ba-00fb5e5e3535.PNG)
+
+![42](https://user-images.githubusercontent.com/86832219/124392976-e15dba80-dd15-11eb-89da-c44defc25ca6.PNG)
+
+![43](https://user-images.githubusercontent.com/86832219/124392986-ec184f80-dd15-11eb-99ec-5ca430292e8c.PNG)
+
+![image](https://user-images.githubusercontent.com/86832219/124393024-1538e000-dd16-11eb-90c4-420b05865e38.png)
+
 
 
 
