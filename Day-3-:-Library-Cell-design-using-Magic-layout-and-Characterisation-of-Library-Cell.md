@@ -5,6 +5,8 @@
 
 ![2](https://user-images.githubusercontent.com/86832219/124386693-37703500-dcf9-11eb-9964-5b14e419ec16.PNG)
 
+In the above figure IP represents the Intellectual Property (IP) which are specific foundary. RISC V ,SRAM are the macros which are placed inside core.In the area surrounding the core I/O cells are placed. Physical design is the step which is used to place Intellectual Property (IP) and macros inside the core area.
+ 
 
 
 
