@@ -64,9 +64,12 @@
 ![13](https://user-images.githubusercontent.com/86832219/124384814-a5642e80-dcf0-11eb-8b5f-a94955b8d813.PNG)
 
 * To run placement use the following command
+
 `run_placement`
 
 ![29](https://user-images.githubusercontent.com/86832219/124384927-2c190b80-dcf1-11eb-8a7e-3aef303ea592.PNG)
+ 
+The standard cells can be seen by zooming the layout i.e., by select and press z. 
 
 
 
