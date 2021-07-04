@@ -7,13 +7,23 @@
  ### Day 1: Inception of Open Source EDA ,OpenLane sky130PDK
  * Introduction
 *  Physical Design
+* Familiar with Openslane 
 *  Openlane ASIC flow
+
 
  ### Day2 : Floorplan and Introduction to  library Cells
 * Floorplan
 * AspectRatio
 * Preplaced cells
 * Decoupling Capacitors
+
+### Day 3: Library Cell design using Magic layout and Characterisation of Library Cell
+
+* CMOS inverter ngspice simulations
+* CMOS Fabrication Process
+* Inception of Layout 
+* Sky130A tech File Labs
+
 
        
 
