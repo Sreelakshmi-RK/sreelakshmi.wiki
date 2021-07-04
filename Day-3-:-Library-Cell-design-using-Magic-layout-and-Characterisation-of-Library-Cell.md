@@ -16,7 +16,7 @@ In the above figure IP represents the Intellectual Property (IP) which are speci
 The IC communicates with hardware and the software .The system software converts the software language into assembly language which is the language understand by the IC and this way the required functionality is performed.
 
 **OpenLane ASIC Flow**
-Openlane is an automated pandR tool which performs the RTS to GDS11 flow.  
+* Openlane is an automated pandR tool which performs the RTS to GDS11 flow.  
 
 ![16](https://user-images.githubusercontent.com/86832219/124387622-f417c580-dcfc-11eb-9a9a-5b84a0b0a74c.PNG)
 
