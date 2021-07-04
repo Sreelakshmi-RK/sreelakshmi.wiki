@@ -123,6 +123,9 @@ One cell is made target and other cell is made source. Routing grids are drawn o
 ![image](https://user-images.githubusercontent.com/86832219/124379794-af793380-dcd6-11eb-8173-bd2c11a77c38.png)    ![image](https://user-images.githubusercontent.com/86832219/124379801-b7d16e80-dcd6-11eb-88ee-942321a30cd7.png)
 laskdfd
 
+* The Command which used for routing is as below. Openlane uses Triton Route to do routing
+
+`run_routing`
 
 
 
