@@ -20,9 +20,9 @@ Openlane is an automated pandR tool which performs the RTS to GDS11 flow.
 
 ![16](https://user-images.githubusercontent.com/86832219/124387622-f417c580-dcfc-11eb-9a9a-5b84a0b0a74c.PNG)
 
-In order to invoke the design we use Linux terminal
-use docker commnad
-use ./flow.tcl -interactive
+* In order to invoke the design we use Linux terminal
+`use docker commnad`
+`use ./flow.tcl -interactive`
 
 
 ![docker](https://user-images.githubusercontent.com/86832219/124387978-3392e180-dcfe-11eb-9764-867d81b4c8f4.PNG)
