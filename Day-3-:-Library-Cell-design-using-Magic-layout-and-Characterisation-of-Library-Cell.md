@@ -20,7 +20,29 @@ The IC communicates with hardware and the software .The system software converts
 
 ![16](https://user-images.githubusercontent.com/86832219/124387622-f417c580-dcfc-11eb-9a9a-5b84a0b0a74c.PNG)
 
-* In order to invoke the design we use Linux terminal
+
+![17](https://user-images.githubusercontent.com/86832219/124390724-86729600-dd0a-11eb-81ed-78cf7eeda8ac.PNG)
+
+![18](https://user-images.githubusercontent.com/86832219/124390752-98eccf80-dd0a-11eb-8b28-6bd7f3a1f0b9.PNG)
+
+![19](https://user-images.githubusercontent.com/86832219/124390780-b28e1700-dd0a-11eb-9c2b-5bc641897da5.PNG)
+
+![20](https://user-images.githubusercontent.com/86832219/124390789-bb7ee880-dd0a-11eb-9151-dd9b5b46fbe5.PNG)
+
+![21](https://user-images.githubusercontent.com/86832219/124390810-d3566c80-dd0a-11eb-9442-bb4eb8249c72.PNG)
+
+![22](https://user-images.githubusercontent.com/86832219/124390816-da7d7a80-dd0a-11eb-83db-04c7c529c1c1.PNG)
+
+![24](https://user-images.githubusercontent.com/86832219/124390826-e701d300-dd0a-11eb-8ef8-620b610772b1.PNG)
+
+![26](https://user-images.githubusercontent.com/86832219/124390836-fda82a00-dd0a-11eb-9eee-63f02e58a533.PNG)
+
+![28](https://user-images.githubusercontent.com/86832219/124390844-0698fb80-dd0b-11eb-9ad0-9688707f35a6.PNG)
+
+![29](https://user-images.githubusercontent.com/86832219/124390848-0dc00980-dd0b-11eb-9661-b707956b5acf.PNG)
+
+
+* In order to invoke the design we use the following commands Linux terminal
 `use docker commnad`
 `use ./flow.tcl -interactive`
 
