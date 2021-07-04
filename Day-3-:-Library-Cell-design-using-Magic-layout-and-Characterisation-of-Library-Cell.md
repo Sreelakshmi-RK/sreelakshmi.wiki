@@ -55,6 +55,12 @@ Use the command prep -design design_name trial_run -overwrite
 
 ![image](https://user-images.githubusercontent.com/86832219/124391151-d3576c00-dd0c-11eb-99c5-4c32296674c3.png) ![image](https://user-images.githubusercontent.com/86832219/124391348-d010b000-dd0d-11eb-9de5-5acf56f26888.png)
 
+* The  percentage number of flops are obtained by dividing number of flops by total number of cells
+**Synthesis :** Synthesis is the process of converting RTL code to optimised gate level netlist.It is obtained by using following command
+`run_synthesis`
+
+![image](https://user-images.githubusercontent.com/86832219/124391753-ba03ef00-dd0f-11eb-9d80-4366cfc7ff34.png)
+
 
 
 
