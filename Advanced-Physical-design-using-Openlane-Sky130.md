@@ -9,6 +9,12 @@
 *  Physical Design
 *  Openlane ASIC flow
 
+ ### Day2 : Floorplan and Introduction to  library Cells
+* Floorplan
+* AspectRatio
+* Preplaced cells
+* Decoupling Capacitors
+
        
 
          
