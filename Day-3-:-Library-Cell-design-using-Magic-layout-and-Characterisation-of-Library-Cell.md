@@ -35,8 +35,7 @@
 **Pin Placement:**
 * The pins are placed around the core.Clock ports are bigger in size when compared to other ports.Backend people decide the pin placement in Pnr flow.
 
-![image](https://user-images.githubusercontent.com/86832219/124381918-8068bf00-dce2-11eb-9770-fa593491bfb4.png)
- 
+
 
 
 
