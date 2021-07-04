@@ -270,8 +270,11 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 # Day 4 : Pre-layout timing analysis and importance of good clock tree
 
 **Setup time**: The time interval for which the data has to be stable before the clock edge is called setup time.
+
 **Hold time** :The time interval for which the data has to be stable after the clock edge is called hold time.
-**Skew:** The difference in the arrival of clock from clock source to clock pin of flipflops.The skew has to be as minimum as possible.Practically zero skew is not possible.
+
+**Skew**: The difference in the arrival of clock from clock source to clock pin of flipflops.The skew has to be as minimum as possible.Practically zero skew is not possible.
+
 **Latency **:The amount of time taken to travel from clock source to clock definition point.
 
 
