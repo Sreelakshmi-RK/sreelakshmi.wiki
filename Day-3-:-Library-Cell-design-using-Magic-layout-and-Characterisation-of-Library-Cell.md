@@ -133,7 +133,19 @@ One cell is made target and other cell is made source. Routing grids are drawn o
 * **Rings**  : Ring is the one which is placed around the chip which Carries VDD and VSS.
 * **Straps** :Since it is difficult to transfer power equally from edge of the chip to centre of the chip .We use vertical and horizontal nets in the chip from the rings to carry power.
 
-![image](https://user-images.githubusercontent.com/86832219/124380398-0b918700-dcda-11eb-88bb-e8de9a55a555.png)
+![image](https://user-images.githubusercontent.com/86832219/124380506-835fb180-dcda-11eb-899c-0527002d05e6.png)
+
+* The command which is used for generating power is as below
+
+``gen_pdn
+![gen](https://user-images.githubusercontent.com/86832219/124380547-d0dc1e80-dcda-11eb-9b33-583fabc94392.PNG)
+
+![infopower](https://user-images.githubusercontent.com/86832219/124380555-d9ccf000-dcda-11eb-989d-2e91d552a7be.PNG)
+
+![power](https://user-images.githubusercontent.com/86832219/124380558-e18c9480-dcda-11eb-8940-7db5242c12c0.PNG)
+
+
+
 
 
 
