@@ -49,13 +49,11 @@ The IC communicates with hardware and the software .The system software converts
 
 ![docker](https://user-images.githubusercontent.com/86832219/124387978-3392e180-dcfe-11eb-9764-867d81b4c8f4.PNG)
 Use the command prep -design design_name trial_run -overwrite
+![image](https://user-images.githubusercontent.com/86832219/124391375-fa626d80-dd0d-11eb-8d2a-8f8057b37b08.png)
 
 ![image](https://user-images.githubusercontent.com/86832219/124391049-49a79e80-dd0c-11eb-982d-3f0205d92222.png)
 
-
-
-
-![image](https://user-images.githubusercontent.com/86832219/124391151-d3576c00-dd0c-11eb-99c5-4c32296674c3.png)
+![image](https://user-images.githubusercontent.com/86832219/124391151-d3576c00-dd0c-11eb-99c5-4c32296674c3.png) ![image](https://user-images.githubusercontent.com/86832219/124391348-d010b000-dd0d-11eb-9de5-5acf56f26888.png)
 
 
 
