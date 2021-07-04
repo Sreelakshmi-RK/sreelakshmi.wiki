@@ -48,6 +48,7 @@ The IC communicates with hardware and the software .The system software converts
 
 
 ![docker](https://user-images.githubusercontent.com/86832219/124387978-3392e180-dcfe-11eb-9764-867d81b4c8f4.PNG)
+Use the command prep -design design_name trial_run -overwrite
 
 ![image](https://user-images.githubusercontent.com/86832219/124391049-49a79e80-dd0c-11eb-982d-3f0205d92222.png)
 
