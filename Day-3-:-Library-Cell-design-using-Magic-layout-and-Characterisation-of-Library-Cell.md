@@ -310,9 +310,6 @@ The information regarding tracks is  present in the track file which is mentione
 
 ![43](https://user-images.githubusercontent.com/86832219/124392986-ec184f80-dd15-11eb-99ec-5ca430292e8c.PNG)
 
-![image](https://user-images.githubusercontent.com/86832219/124393024-1538e000-dd16-11eb-90c4-420b05865e38.png)
-
-
 The modified config.tcl is as below . It is modified using Esc+i.
 
 ![1](https://user-images.githubusercontent.com/86832219/124393370-d4da6180-dd17-11eb-9daa-a122d8a9e245.PNG)
@@ -331,7 +328,7 @@ After synthesis
 
 `run_placement`
 
-![vsdstdcell](https://user-images.githubusercontent.com/86832219/124393820-f63c4d00-dd19-11eb-891f-4a5a1556d46c.PNG)
+![vsdstdcell](https://user-images.githubusercontent.com/86832219/124393820-f63c4d00-dd19-11eb-891f-4a5a1556d46c.PNG)  ![image](https://user-images.githubusercontent.com/86832219/124393024-1538e000-dd16-11eb-90c4-420b05865e38.png)
 
 
 
@@ -343,6 +340,8 @@ After synthesis
 
 
 # Day 5: Routing and Power Distribution
+***
+
 
 **Routing** : The process of interconnecting the metal wire to all the cells  i.e., Macros,stdcells which are present in the core. Electrical connections using metals and vias are created in the layout, defined by the logical connections which are present in the netlist.Connections are made using vias for different metals.The main goal of routing is to reduce the total interconnect length.  
 **Routing is of two types**
