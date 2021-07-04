@@ -325,6 +325,13 @@ The modified config.tcl is as below . It is modified using Esc+i.
 
 ![2](https://user-images.githubusercontent.com/86832219/124393447-2d116380-dd18-11eb-9502-3001cec6134f.PNG)
 
+Since the slack is met change the  strategy of synthesis, buffering, sizing to reduce the slack violations and run synthesis again.
+
+After synthesis 
+
+`run_placement`
+
+![vsdstdcell](https://user-images.githubusercontent.com/86832219/124393820-f63c4d00-dd19-11eb-891f-4a5a1556d46c.PNG)
 
 
 
