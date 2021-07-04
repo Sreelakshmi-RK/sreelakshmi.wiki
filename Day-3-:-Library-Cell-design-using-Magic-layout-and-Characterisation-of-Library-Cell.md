@@ -51,6 +51,11 @@
 
 ![image](https://user-images.githubusercontent.com/86832219/124384073-5b2d7e00-dced-11eb-9466-8863e223b019.png)
 
+* The floorplan is run by using the following command
+
+`run_floorplan`
+
+
 
 
 
