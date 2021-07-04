@@ -22,6 +22,14 @@
 
 ![image](https://user-images.githubusercontent.com/86832219/124381645-2287a780-dce1-11eb-80dc-1f166e477c0c.png)
 
+**Decoupling Capacitors:**
+* In order to protect the cells from the disturbances which occur in power supply deccouplig Capcitors are used.It is better to surround the macros using decoupling capacitors which are generally called as decap cells.
+
+![image](https://user-images.githubusercontent.com/86832219/124381703-89a55c00-dce1-11eb-87fe-b57903277e66.png)
+
+
+
+
 
 
 
