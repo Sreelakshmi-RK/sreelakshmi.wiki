@@ -104,10 +104,16 @@ The following represents the cases of PMOS and NMOS where there is variation in 
        ***
 # Day 5: Routing and Power Distribution
 
-Routing : The process of interconnecting the metal wire to all the cells  i.e., Macros,stdcells which are present in the core. Electrical connections using metals and vias are created in the layout, defined by the logical connections which are present in the netlist.  
-Routing is of two types
-Global Routing
-Detailed Routing
+Routing : The process of interconnecting the metal wire to all the cells  i.e., Macros,stdcells which are present in the core. Electrical connections using metals and vias are created in the layout, defined by the logical connections which are present in the netlist.Connections are made using vias for different metals.The main goal of routing is to reduce the total interconnect length.  
+*Routing is of two types
+**Global Routing**:
+* In Global Routing we dont do the actaul connections.The approximate interconnections between the blocks are made in this.In other words it just plan the connections .
+**Detailed Routing:**
+* Detailed routing takes information from global routing and does the actual interconnection between the cells. 
+
+
+![image](https://user-images.githubusercontent.com/86832219/124377882-07f70380-dccc-11eb-9d0b-dc1a6832267e.png)
+
 
 
 
