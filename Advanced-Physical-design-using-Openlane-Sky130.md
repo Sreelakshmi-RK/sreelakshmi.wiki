@@ -30,6 +30,11 @@
 * ClockTreeSynthesis (CTS) using TritonCTS 
 * Timing Analysis using OpenSTA
 
+### Day 5: Routing and Power Distribution
+* Lee_Maze Routing Algorithm
+* Power Distribution
+* Triton Route Features
+
 
        
 
