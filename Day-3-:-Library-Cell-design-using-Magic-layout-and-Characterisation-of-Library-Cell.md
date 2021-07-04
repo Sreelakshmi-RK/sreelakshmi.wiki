@@ -275,13 +275,16 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 
 **Skew**: The difference in the arrival of clock from clock source to clock pin of flipflops.The skew has to be as minimum as possible.Practically zero skew is not possible.
 
-**Latency **:The amount of time taken to travel from clock source to clock definition point.
+**Latency** :The amount of time taken to travel from clock source to clock definition point.
+
+
+**Clock Tree Synthesis:** CTS is the process of building the clock tree. Buffers and inverters are used for building the clock tree.The main aim of CTS is to minimise the clock skew. 
 
 
 
 # Day 5: Routing and Power Distribution
 
-Routing : The process of interconnecting the metal wire to all the cells  i.e., Macros,stdcells which are present in the core. Electrical connections using metals and vias are created in the layout, defined by the logical connections which are present in the netlist.Connections are made using vias for different metals.The main goal of routing is to reduce the total interconnect length.  
+**Routing** : The process of interconnecting the metal wire to all the cells  i.e., Macros,stdcells which are present in the core. Electrical connections using metals and vias are created in the layout, defined by the logical connections which are present in the netlist.Connections are made using vias for different metals.The main goal of routing is to reduce the total interconnect length.  
 **Routing is of two types**
 
 **Global Routing:**
