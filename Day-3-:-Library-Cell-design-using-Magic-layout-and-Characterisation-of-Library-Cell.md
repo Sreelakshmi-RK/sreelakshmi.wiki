@@ -277,8 +277,30 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 
 **Latency** :The amount of time taken to travel from clock source to clock definition point.
 
+**Clock Jitter**: The variation of clock edge from the ideal clock edge is called jitter.It is modelled by using clock uncerrtainity.
+
 
 **Clock Tree Synthesis:** CTS is the process of building the clock tree. Buffers and inverters are used for building the clock tree.The main aim of CTS is to minimise the clock skew. 
+
+![cts](https://user-images.githubusercontent.com/86832219/124392580-208b0c00-dd14-11eb-9f4a-da5682ecb60a.PNG)
+
+When u press g reference cell can be seen.
+
+![33](https://user-images.githubusercontent.com/86832219/124392692-c179c700-dd14-11eb-95bf-60979113b4d0.PNG)
+
+![35](https://user-images.githubusercontent.com/86832219/124392866-48c73a80-dd15-11eb-92bb-8fa0613c802e.PNG)
+
+
+![38](https://user-images.githubusercontent.com/86832219/124392872-5250a280-dd15-11eb-912a-a8d9fb6bd2d2.PNG)
+
+
+![39](https://user-images.githubusercontent.com/86832219/124392888-6f857100-dd15-11eb-9b0f-9fe4b5ba899a.PNG)
+
+
+
+
+
+
 
 
 
