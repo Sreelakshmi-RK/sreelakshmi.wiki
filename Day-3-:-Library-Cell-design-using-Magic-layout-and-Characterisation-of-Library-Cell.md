@@ -55,6 +55,14 @@
 
 `run_floorplan`
 
+* The layout of the floorplan obtained can be seen by using  following command 
+`magic -T`
+![11](https://user-images.githubusercontent.com/86832219/124384784-88c7f680-dcf0-11eb-9bed-f5d076fac455.PNG)
+
+![12](https://user-images.githubusercontent.com/86832219/124384794-9aa99980-dcf0-11eb-8e6c-99441d07db20.PNG)
+
+![13](https://user-images.githubusercontent.com/86832219/124384814-a5642e80-dcf0-11eb-8b5f-a94955b8d813.PNG)
+
 
 
 
