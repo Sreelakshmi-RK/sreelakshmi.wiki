@@ -315,8 +315,16 @@ The information regarding tracks is  present in the track file which is mentione
 
 The modified config.tcl is as below . It is modified using Esc+i.
 
+![1](https://user-images.githubusercontent.com/86832219/124393370-d4da6180-dd17-11eb-9daa-a122d8a9e245.PNG)
 
-![31](https://user-images.githubusercontent.com/86832219/124393239-14547e00-dd17-11eb-9b81-5569a6a6d97f.PNG)
+![52](https://user-images.githubusercontent.com/86832219/124393420-0fdc9500-dd18-11eb-9b36-8cb675cadaf6.PNG)
+
+![51](https://user-images.githubusercontent.com/86832219/124393425-1834d000-dd18-11eb-95a5-01bdc031d376.PNG)
+
+![3](https://user-images.githubusercontent.com/86832219/124393441-2551bf00-dd18-11eb-8800-7837e1ea8677.PNG)
+
+![2](https://user-images.githubusercontent.com/86832219/124393447-2d116380-dd18-11eb-9502-3001cec6134f.PNG)
+
 
 
 
