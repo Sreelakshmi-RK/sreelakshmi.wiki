@@ -1,7 +1,8 @@
 
 
 
-#Day 3 : Library Cell design using Magic layout and Characterisation of Library Cell
+
+
 **Spice deck**
 
 * Spice deck is the one which gives information regarding the connectivity of components.In other words we can call this as netlist. 
