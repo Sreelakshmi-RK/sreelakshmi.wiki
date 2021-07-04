@@ -11,8 +11,15 @@ In the above figure IP represents the Intellectual Property (IP) which are speci
 * Physical is the process of converting the circuit description which is written in HDL(Hardware Description Language) into a physical layout.It consists of different stages 
 * Floorplan : In this macros are placed in the core area.
 * Placement :In this standard cells are placed.
-* Clock Tree Synthesis: In this clock tree is bult.
+* Clock Tree Synthesis: In this clock tree is built.
 * Routing: In this interconnections are made using metal layerrs and vias.
+The IC communicates with hardware and the software .The system software converts the software language into assembly language which is the language understand by the IC and this way the required functionality is performed.
+
+**OpenLane ASIC Flow**
+
+![16](https://user-images.githubusercontent.com/86832219/124387622-f417c580-dcfc-11eb-9a9a-5b84a0b0a74c.PNG)
+
+
 
 
 
