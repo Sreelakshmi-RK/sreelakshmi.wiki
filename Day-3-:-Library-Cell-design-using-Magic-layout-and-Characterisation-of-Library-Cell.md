@@ -67,7 +67,9 @@
 
 `run_placement`
 
+![29](https://user-images.githubusercontent.com/86832219/124385102-fe809200-dcf1-11eb-8c21-2d612959dc53.PNG)
 
+![place](https://user-images.githubusercontent.com/86832219/124385107-05a7a000-dcf2-11eb-9064-2b0c2d0825c7.PNG)
  
 The standard cells can be seen by zooming the layout i.e., by select and press z. 
 
