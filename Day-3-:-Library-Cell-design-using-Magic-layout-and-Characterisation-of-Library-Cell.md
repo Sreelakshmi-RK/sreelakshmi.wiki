@@ -8,15 +8,25 @@
 * It is the block around the core which contains i/o ports.
 * **Aspect Ratio**:
 * It wiil decide the size and shape of the chip.It is the ratio of vertical routing resources to the horizontal routing resources.If its value is 1 then it is of square shape and if it is greater than 1 then it is of rectangular shape.
-*Aspect Ratio = Height / Width
+> Aspect Ratio = Height / Width
 * **Core Utilisation**:
 *It defines the area occupied by macros,standard cells and other cells.If Core utilisation is 70% that means 70% of core area is use for placing the standard cells,macros and other cells and remaining 30% is for routing.In other words it is the area occupied by the netlist.
-*Utilisation factor= Area occupied by the netlist /Total area of the core.
+> Utilisation factor= Area occupied by the netlist /Total area of the core.
 
 ![image](https://user-images.githubusercontent.com/86832219/124381210-d471a480-dcde-11eb-897f-97ae7af54c1d.png)
 
+**Preplaced cells:**
+* These have user defined locationa and hence placed in chip before automated before automated placement and routing and this type of cells are called preplaced cells.Once they are placed on the core area they are not moved by any automated tools and the are fixed.Some of pre placedcells are mux,flipflop and comparator etc.
+
+![image](https://user-images.githubusercontent.com/86832219/124381566-db99b200-dce0-11eb-827a-8c232499185c.png)
+
+![image](https://user-images.githubusercontent.com/86832219/124381645-2287a780-dce1-11eb-80dc-1f166e477c0c.png)
 
 
+
+
+
+ # Day 3: Library Cell design using Magic layout and Characterisation of Library Cell
 
 **Spice deck**
 
