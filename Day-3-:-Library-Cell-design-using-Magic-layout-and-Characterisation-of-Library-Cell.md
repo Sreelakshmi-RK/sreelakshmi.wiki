@@ -290,6 +290,10 @@ When u press g reference cell can be seen.
 
 ![35](https://user-images.githubusercontent.com/86832219/124392866-48c73a80-dd15-11eb-92bb-8fa0613c802e.PNG)
 
+The information regarding tracks is  present in the track file which is mentioned below
+
+![31](https://user-images.githubusercontent.com/86832219/124393239-14547e00-dd17-11eb-9b81-5569a6a6d97f.PNG)
+
 
 ![38](https://user-images.githubusercontent.com/86832219/124392872-5250a280-dd15-11eb-912a-a8d9fb6bd2d2.PNG)
 
@@ -307,6 +311,13 @@ When u press g reference cell can be seen.
 ![43](https://user-images.githubusercontent.com/86832219/124392986-ec184f80-dd15-11eb-99ec-5ca430292e8c.PNG)
 
 ![image](https://user-images.githubusercontent.com/86832219/124393024-1538e000-dd16-11eb-90c4-420b05865e38.png)
+
+
+The modified config.tcl is as below . It is modified using Esc+i.
+
+
+![31](https://user-images.githubusercontent.com/86832219/124393239-14547e00-dd17-11eb-9b81-5569a6a6d97f.PNG)
+
 
 
 
