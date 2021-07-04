@@ -24,6 +24,12 @@
 * Inception of Layout 
 * Sky130A tech File Labs
 
+### Day 4 : Pre-layout timing analysis and importance of good clock tree
+
+* Delay tables and Timing Models
+* ClockTreeSynthesis (CTS) using TritonCTS 
+* Timing Analysis using OpenSTA
+
 
        
 
