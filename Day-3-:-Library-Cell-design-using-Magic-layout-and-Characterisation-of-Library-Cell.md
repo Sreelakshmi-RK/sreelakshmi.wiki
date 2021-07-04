@@ -1,4 +1,7 @@
-# Day 3 : Library Cell design using Magic layout and Characterisation of Library Cell
+
+***
+
+#Day 3 : Library Cell design using Magic layout and Characterisation of Library Cell
 **Spice deck**
 * Spice deck is the one which gives information regarding the connectivity of components.In other words we can call this as netlist. 
 
@@ -96,6 +99,13 @@ The following represents the cases of PMOS and NMOS where there is variation in 
 
 ![24](https://user-images.githubusercontent.com/86832219/124356264-b0f12000-dc32-11eb-8030-d290e6b63aea.PNG)
 
+       ***
+# Day 5: Routing and Power Distribution
+
+Routing : The process of interconnecting the metal wire to all the cells  i.e., Macros,stdcells which are present in the core. Electrical connections using metals and vias are created in the layout, defined by the logical connections which are present in the netlist.  
+Routing is of two types
+Global Routing
+Detailed Routing
 
 
 
