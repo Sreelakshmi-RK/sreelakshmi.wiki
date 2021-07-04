@@ -7,7 +7,7 @@
 
 In the above figure IP represents the Intellectual Property (IP) which are specific foundary. RISC V ,SRAM are the macros which are placed inside core.In the area surrounding the core I/O cells are placed. Physical design is the step which is used to place Intellectual Property (IP) and macros inside the core area.
 
-**Physical Design **
+**Physical design**
 * Physical is the process of converting the circuit description which is written in HDL(Hardware Description Language) into a physical layout.It consists of different stages 
 * Floorplan : In this macros are placed in the core area.
 * Placement :In this standard cells are placed.
