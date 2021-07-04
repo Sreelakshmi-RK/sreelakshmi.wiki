@@ -51,7 +51,8 @@ The IC communicates with hardware and the software .The system software converts
 
 ![image](https://user-images.githubusercontent.com/86832219/124391049-49a79e80-dd0c-11eb-982d-3f0205d92222.png)
 
-![image](https://user-images.githubusercontent.com/86832219/124391049-49a79e80-dd0c-11eb-982d-3f0205d92222.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/86832219/124391151-d3576c00-dd0c-11eb-99c5-4c32296674c3.png)
 
