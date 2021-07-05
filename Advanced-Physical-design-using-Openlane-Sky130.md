@@ -428,8 +428,17 @@ One cell is made target and other cell is made source. Routing grids are drawn o
 ![power](https://user-images.githubusercontent.com/86832219/124380558-e18c9480-dcda-11eb-8940-7db5242c12c0.PNG)
 
 
+***
 
+## Acknoweledge
 
+Kunal Ghosh , Co-founder (VSD Corp. Pvt. Ltd).
+
+Nickson Jose , VSD VLSI Engineer
+
+Mansi Mahapatar VSD TA
+
+MiliAnand  VSD TA
 
 
 
