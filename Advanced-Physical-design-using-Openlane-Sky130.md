@@ -119,7 +119,7 @@ Use the command prep -design design_name trial_run -overwrite
 
 
 
- ### Day2 : Floorplan and Introduction to  library Cells
+ ## Day2 : Floorplan and Introduction to  library Cells
 
 **Floorplan**
 * It is the first step in the physical design.The quality of floorplan will decide the chip performance .It is the process of placing macros in the core area. It determines the size of the die and create wire tracks for placement of standard cells.
