@@ -34,6 +34,8 @@
 * Lee_Maze Routing Algorithm
 * Power Distribution
 * Triton Route Features
+***
+
 
 
        
@@ -135,7 +137,7 @@ Use the command prep -design design_name trial_run -overwrite
 ![image](https://user-images.githubusercontent.com/86832219/124381210-d471a480-dcde-11eb-897f-97ae7af54c1d.png)
 
 **Preplaced cells:**
-* These have user defined locationa and hence placed in chip before automated before automated placement and routing and this type of cells are called preplaced cells.Once they are placed on the core area they are not moved by any automated tools and the are fixed.Some of pre placedcells are mux,flipflop and comparator etc.
+* These have user defined locationa and hence placed in chip before automated before automated placement and routing and this type of cells are called preplaced cells.Once they are placed on the core area they are not moved by any automated tools and the are fixed.Some of preplaced cells are mux,flipflop and comparator etc.
 
 ![image](https://user-images.githubusercontent.com/86832219/124381566-db99b200-dce0-11eb-827a-8c232499185c.png)
 
